@@ -1,0 +1,146 @@
+/* Сброс отступов и выбор простого шрифта */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Белый фон, чтобы было проще */
+    color: #000000;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+/* --- Шапка сайта в виде таблицы --- */
+.header-table {
+    display: flex; /* Выстраивает элементы в ряд */
+    justify-content: space-between; /* Разносит по краям (влево и вправо) */
+    border: 2px solid black; /* Рамка, как у таблицы */
+    padding: 10px 20px;
+    margin-bottom: 30px;
+    background-color: #f9f9f9;
+}
+
+/* Ссылки в шапке */
+.header-table a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.header-table a:hover {
+    text-decoration: underline;
+}
+
+/* --- Основной контейнер для контента --- */
+.container {
+    max-width: 900px;
+    margin: 0 auto; /* Центрирует контент на экране */
+}
+
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* --- Блоки статей на главной --- */
+.preview {
+    border-bottom: 1px solid #ccc; /* Разделительная линия между статьями */
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    overflow: hidden; /* Чтобы картинка не вылезала за рамки */
+}
+
+/* Обтекание картинки текстом */
+.preview img {
+    float: left; /* Картинка слева, текст обтекает справа */
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 1px solid black; /* Простая рамка для картинки */
+}
+
+.preview h2 {
+    margin-bottom: 10px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: blue; /* Простая синяя ссылка */
+}
+
+/* --- Страница самой статьи --- */
+.article-page {
+    border: 1px solid black; /* Простая рамка вокруг текста */
+    padding: 20px;
+}
+
+.article-img {
+    float: left; /* Текст "оптикает" картинку */
+    width: 250px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: blue;
+}
+
+/* --- Страница регистрации --- */
+.reg-form {
+    display: flex;
+    flex-direction: column; /* Элементы формы идут друг под другом */
+    max-width: 400px; /* Форма не растягивается на весь экран */
+    margin: 0 auto;
+    border: 2px solid black; /* Рамка вокруг формы */
+    padding: 20px;
+}
+
+.reg-form label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.reg-form input[type="text"],
+.reg-form input[type="email"],
+.reg-form input[type="password"],
+.reg-form input[type="file"] {
+    padding: 5px;
+    border: 1px solid black; /* Простые рамки полей */
+    width: 100%;
+}
+
+.radio-group, .checkbox-group {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.radio-group label {
+    margin-right: 15px; /* Отступ между радиокнопками */
+    font-weight: normal;
+}
+
+.submit-btn {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #eee; /* Легкий серый фон при наведении */
+}
