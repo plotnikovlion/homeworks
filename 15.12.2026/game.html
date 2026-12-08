@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+    <meta charset="UTF-8">
+    <title>Бинарный поиск</title>
+</head>
+<body>
+    <script>
+        let min=1;
+        let max=32;
+        let attempts=0;
+        let guessed=false;
+        alert("Загадайте число от 1 до 32, а я попробую отгадать.");
+        while (attempts<5){
+            let middle=Math.floor((min+max)/2);
+            attempts++;
+            let answer=prompt(`Попытка равна ${attempts}.\nВаше число равно ${middle}?\nВведите:\n> (если ваше число больше)\n< (если ваше число меньше)\n= (если ваше число равно)`);
+            if (answer ==="="){
+                alert(`Ваше число ${middle}!`);
+                guessed=true;
+                break;
+            }else if(answer===">"){
+                min=middle+1;
+            }else if(answer==="<"){
+                max=middle-1;
+            }else{
+                alert('Ошибка!');
+                attempts--;
+            }
+            if (min>max){
+                alert("Ошибка!")
+                break;
+            }
+        }
+    </script>
+</body>
+</html>
