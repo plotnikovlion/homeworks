@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-table">
+        <a href="index.html">На главную</a>
+        <a href="register.html">Регистрация</a>
+    </header>
+
+    <main class="container">
+        <h1>Создать аккаунт</h1>
+        
+        <form action="#" method="POST" class="reg-form">
+            <label for="name">Ваше имя (текст):</label>
+            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="ivan@mail.ru" required>
+
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required>
+
+            <label for="avatar">Загрузить изображение (аватар):</label>
+            <input type="file" id="avatar" name="avatar" accept="image/*">
+
+            <div class="radio-group">
+                <span>Пол:</span>
+                <label><input type="radio" name="gender" value="male" required> Мужской</label>
+                <label><input type="radio" name="gender" value="female"> Женский</label>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="newsletter" required> 
+                    Согласен на получение рассылки
+                </label>
+            </div>
+
+            <button type="submit" class="submit-btn">Зарегистрироваться</button>
+        </form>
+    </main>
+    <script>
+        const labels = document.querySelectorAll('label');
+        labels.forEach(label => {label.style.color = 'red';});
+        const inputs = document.querySelectorAll('input');
+        inputs.forEach(input => {input.style.color = 'blue'; input.style.backgroundColor='#f0f8ff';});
+        function clear(elem){
+            if (elem){
+                elem.innerHTML='';
+            }
+        }
+        clear(document.querySelector('.radio-group'));
+    </script>
+</body>
+</html>
